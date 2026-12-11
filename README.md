@@ -6,17 +6,17 @@ My journey through Harvard University's Introduction to Computer Science.
 
 
 
-\## Learning Progress
+### Learning Progress
 
 
 
-\- \[x] Week 0 - Scratch
+- \[x] Week 0 - Scratch
 
-\- \[ ] Week 1 - C
+- \[ ] Week 1 - C
 
-\- \[ ] Week 2 - Arrays
+- \[ ] Week 2 - Arrays
 
-\- \[ ] Week 3 - Algorithms
+- \[ ] Week 3 - Algorithms
 
 \- \[ ] Week 4 - Memory
 
