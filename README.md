@@ -1,4 +1,4 @@
-\# Harvard CS50x 2026
+# Harvard CS50x 2026
 
 
 
