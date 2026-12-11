@@ -12,9 +12,9 @@ My journey through Harvard University's Introduction to Computer Science.
 
 - \[x] Week 0 - Scratch
 
-- \[ ] Week 1 - C
+- \[x] Week 1 - C
 
-- \[ ] Week 2 - Arrays
+- \[x] Week 2 - Arrays
 
 - \[ ] Week 3 - Algorithms
 
@@ -34,7 +34,7 @@ My journey through Harvard University's Introduction to Computer Science.
 
 
 
-\## Goal
+## Goal
 
 
 
