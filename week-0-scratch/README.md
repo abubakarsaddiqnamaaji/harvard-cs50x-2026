@@ -9,15 +9,15 @@
 
 ### 
 
-### ## Overview
+### Overview
 
-### 
+ 
 
 ### Week 0 introduced the fundamentals of computer science and computational thinking using Scratch, a visual programming language.
 
 ### 
 
-### ## Concepts Learned
+### Concepts Learned
 
 ### 
 
@@ -39,7 +39,7 @@
 
 ### 
 
-### ## Practical Work
+### Practical Work
 
 ### 
 
@@ -51,7 +51,7 @@
 
 ### 
 
-### ## Reflection
+###  Reflection
 
 ### 
 
@@ -59,7 +59,7 @@
 
 ### 
 
-### ## Project
+###  Project
 
 ### 
 
