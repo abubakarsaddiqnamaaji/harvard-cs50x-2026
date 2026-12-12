@@ -1,16 +1,16 @@
-### \# Week 0 – Scratch
+### # Week 0 – Scratch
 
 ### 
 
-### \*\*Course:\*\* Harvard CS50x 2026  
+### **Course:** Harvard CS50x 2026  
 
-### \*\*Topic:\*\* Scratch  
+### **Topic:** Scratch  
 
-### \*\*Status:\*\* Completed
+### **Status:** Completed
 
 ### 
 
-### \## Overview
+### ## Overview
 
 ### 
 
@@ -18,41 +18,41 @@
 
 ### 
 
-### \## Concepts Learned
+### ## Concepts Learned
 
 ### 
 
-### \- Algorithms
+### - Algorithms
 
-### \- Functions
+### - Functions
 
-### \- Events
+### - Events
 
-### \- Loops
+### - Loops
 
-### \- Conditions
+### - Conditions
 
-### \- Variables
+### - Variables
 
-### \- Abstraction
+### - Abstraction
 
-### \- Computational thinking
-
-### 
-
-### \## Practical Work
+### - Computational thinking
 
 ### 
 
-### \- Completed CS50x Week 0.
-
-### \- Explored programming concepts using Scratch.
-
-### \- Worked with visual programming blocks.
+### ## Practical Work
 
 ### 
 
-### \## Reflection
+### - Completed CS50x Week 0.
+
+### - Explored programming concepts using Scratch.
+
+### - Worked with visual programming blocks.
+
+### 
+
+### ## Reflection
 
 ### 
 
@@ -60,7 +60,7 @@
 
 ### 
 
-### \## Project
+### ## Project
 
 ### 
 
@@ -68,7 +68,7 @@
 
 ### 
 
-### \---
+### ---
 
 ### 
 
