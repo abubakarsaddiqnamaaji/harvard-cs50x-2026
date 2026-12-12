@@ -1,7 +1,7 @@
 # Week 0 – Scratch
 
 
-### **Course:** Harvard CS50x 2026  
+## **Course:** Harvard CS50x 2026  
 
 ### **Topic:** Scratch  
 
