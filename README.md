@@ -1,4 +1,4 @@
-\# Harvard CS50x 2026
+# Harvard CS50x 2026
 
 
 
@@ -6,35 +6,35 @@ My journey through Harvard University's Introduction to Computer Science.
 
 
 
-\## Learning Progress
+### Learning Progress
 
 
 
-\- \[x] Week 0 - Scratch
+- \[x] Week 0 - Scratch
 
-\- \[ ] Week 1 - C
+- \[x] Week 1 - C
 
-\- \[ ] Week 2 - Arrays
+- \[x] Week 2 - Arrays
 
-\- \[ ] Week 3 - Algorithms
+- \[ ] Week 3 - Algorithms
 
-\- \[ ] Week 4 - Memory
+- \[ ] Week 4 - Memory
 
-\- \[ ] Week 5 - Data Structures
+- \[ ] Week 5 - Data Structures
 
-\- \[ ] Week 6 - Python
+- \[ ] Week 6 - Python
 
-\- \[ ] Week 7 - SQL
+- \[ ] Week 7 - SQL
 
-\- \[ ] Week 8 - HTML, CSS, JavaScript
+- \[ ] Week 8 - HTML, CSS, JavaScript
 
-\- \[ ] Week 9 - Flask
+- \[ ] Week 9 - Flask
 
-\- \[ ] Final Project
+- \[ ] Final Project
 
 
 
-\## Goal
+## Goal
 
 
 
